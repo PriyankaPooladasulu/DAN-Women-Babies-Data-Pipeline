@@ -1,0 +1,501 @@
+report_id,pregnancy_id,pathology_text
+PATH_0001,PREG_2025_0001,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0002,PREG_2025_0002,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0003,PREG_2025_0003,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0004,PREG_2025_0004,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0005,PREG_2025_0005,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0006,PREG_2025_0006,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0007,PREG_2025_0007,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0008,PREG_2025_0008,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0009,PREG_2025_0009,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0010,PREG_2025_0010,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0011,PREG_2025_0011,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0012,PREG_2025_0012,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0013,PREG_2025_0013,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0014,PREG_2025_0014,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0015,PREG_2025_0015,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0016,PREG_2025_0016,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0017,PREG_2025_0017,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0018,PREG_2025_0018,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0019,PREG_2025_0019,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0020,PREG_2025_0020,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0021,PREG_2025_0021,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0022,PREG_2025_0022,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0023,PREG_2025_0023,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0024,PREG_2025_0024,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0025,PREG_2025_0025,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0026,PREG_2025_0026,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0027,PREG_2025_0027,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0028,PREG_2025_0028,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0029,PREG_2025_0029,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0030,PREG_2025_0030,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0031,PREG_2025_0031,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0032,PREG_2025_0032,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0033,PREG_2025_0033,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0034,PREG_2025_0034,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0035,PREG_2025_0035,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0036,PREG_2025_0036,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0037,PREG_2025_0037,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0038,PREG_2025_0038,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0039,PREG_2025_0039,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0040,PREG_2025_0040,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0041,PREG_2025_0041,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0042,PREG_2025_0042,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0043,PREG_2025_0043,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0044,PREG_2025_0044,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0045,PREG_2025_0045,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0046,PREG_2025_0046,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0047,PREG_2025_0047,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0048,PREG_2025_0048,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0049,PREG_2025_0049,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0050,PREG_2025_0050,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0051,PREG_2025_0051,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0052,PREG_2025_0052,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0053,PREG_2025_0053,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0054,PREG_2025_0054,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0055,PREG_2025_0055,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0056,PREG_2025_0056,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0057,PREG_2025_0057,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0058,PREG_2025_0058,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0059,PREG_2025_0059,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0060,PREG_2025_0060,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0061,PREG_2025_0061,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0062,PREG_2025_0062,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0063,PREG_2025_0063,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0064,PREG_2025_0064,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0065,PREG_2025_0065,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0066,PREG_2025_0066,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0067,PREG_2025_0067,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0068,PREG_2025_0068,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0069,PREG_2025_0069,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0070,PREG_2025_0070,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0071,PREG_2025_0071,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0072,PREG_2025_0072,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0073,PREG_2025_0073,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0074,PREG_2025_0074,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0075,PREG_2025_0075,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0076,PREG_2025_0076,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0077,PREG_2025_0077,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0078,PREG_2025_0078,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0079,PREG_2025_0079,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0080,PREG_2025_0080,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0081,PREG_2025_0081,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0082,PREG_2025_0082,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0083,PREG_2025_0083,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0084,PREG_2025_0084,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0085,PREG_2025_0085,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0086,PREG_2025_0086,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0087,PREG_2025_0087,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0088,PREG_2025_0088,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0089,PREG_2025_0089,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0090,PREG_2025_0090,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0091,PREG_2025_0091,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0092,PREG_2025_0092,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0093,PREG_2025_0093,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0094,PREG_2025_0094,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0095,PREG_2025_0095,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0096,PREG_2025_0096,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0097,PREG_2025_0097,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0098,PREG_2025_0098,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0099,PREG_2025_0099,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0100,PREG_2025_0100,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0101,PREG_2025_0101,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0102,PREG_2025_0102,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0103,PREG_2025_0103,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0104,PREG_2025_0104,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0105,PREG_2025_0105,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0106,PREG_2025_0106,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0107,PREG_2025_0107,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0108,PREG_2025_0108,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0109,PREG_2025_0109,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0110,PREG_2025_0110,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0111,PREG_2025_0111,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0112,PREG_2025_0112,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0113,PREG_2025_0113,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0114,PREG_2025_0114,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0115,PREG_2025_0115,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0116,PREG_2025_0116,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0117,PREG_2025_0117,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0118,PREG_2025_0118,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0119,PREG_2025_0119,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0120,PREG_2025_0120,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0121,PREG_2025_0121,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0122,PREG_2025_0122,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0123,PREG_2025_0123,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0124,PREG_2025_0124,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0125,PREG_2025_0125,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0126,PREG_2025_0126,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0127,PREG_2025_0127,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0128,PREG_2025_0128,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0129,PREG_2025_0129,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0130,PREG_2025_0130,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0131,PREG_2025_0131,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0132,PREG_2025_0132,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0133,PREG_2025_0133,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0134,PREG_2025_0134,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0135,PREG_2025_0135,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0136,PREG_2025_0136,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0137,PREG_2025_0137,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0138,PREG_2025_0138,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0139,PREG_2025_0139,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0140,PREG_2025_0140,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0141,PREG_2025_0141,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0142,PREG_2025_0142,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0143,PREG_2025_0143,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0144,PREG_2025_0144,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0145,PREG_2025_0145,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0146,PREG_2025_0146,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0147,PREG_2025_0147,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0148,PREG_2025_0148,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0149,PREG_2025_0149,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0150,PREG_2025_0150,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0151,PREG_2025_0151,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0152,PREG_2025_0152,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0153,PREG_2025_0153,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0154,PREG_2025_0154,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0155,PREG_2025_0155,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0156,PREG_2025_0156,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0157,PREG_2025_0157,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0158,PREG_2025_0158,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0159,PREG_2025_0159,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0160,PREG_2025_0160,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0161,PREG_2025_0161,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0162,PREG_2025_0162,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0163,PREG_2025_0163,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0164,PREG_2025_0164,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0165,PREG_2025_0165,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0166,PREG_2025_0166,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0167,PREG_2025_0167,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0168,PREG_2025_0168,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0169,PREG_2025_0169,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0170,PREG_2025_0170,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0171,PREG_2025_0171,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0172,PREG_2025_0172,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0173,PREG_2025_0173,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0174,PREG_2025_0174,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0175,PREG_2025_0175,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0176,PREG_2025_0176,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0177,PREG_2025_0177,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0178,PREG_2025_0178,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0179,PREG_2025_0179,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0180,PREG_2025_0180,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0181,PREG_2025_0181,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0182,PREG_2025_0182,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0183,PREG_2025_0183,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0184,PREG_2025_0184,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0185,PREG_2025_0185,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0186,PREG_2025_0186,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0187,PREG_2025_0187,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0188,PREG_2025_0188,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0189,PREG_2025_0189,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0190,PREG_2025_0190,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0191,PREG_2025_0191,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0192,PREG_2025_0192,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0193,PREG_2025_0193,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0194,PREG_2025_0194,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0195,PREG_2025_0195,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0196,PREG_2025_0196,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0197,PREG_2025_0197,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0198,PREG_2025_0198,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0199,PREG_2025_0199,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0200,PREG_2025_0200,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0201,PREG_2025_0201,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0202,PREG_2025_0202,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0203,PREG_2025_0203,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0204,PREG_2025_0204,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0205,PREG_2025_0205,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0206,PREG_2025_0206,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0207,PREG_2025_0207,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0208,PREG_2025_0208,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0209,PREG_2025_0209,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0210,PREG_2025_0210,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0211,PREG_2025_0211,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0212,PREG_2025_0212,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0213,PREG_2025_0213,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0214,PREG_2025_0214,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0215,PREG_2025_0215,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0216,PREG_2025_0216,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0217,PREG_2025_0217,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0218,PREG_2025_0218,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0219,PREG_2025_0219,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0220,PREG_2025_0220,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0221,PREG_2025_0221,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0222,PREG_2025_0222,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0223,PREG_2025_0223,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0224,PREG_2025_0224,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0225,PREG_2025_0225,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0226,PREG_2025_0226,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0227,PREG_2025_0227,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0228,PREG_2025_0228,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0229,PREG_2025_0229,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0230,PREG_2025_0230,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0231,PREG_2025_0231,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0232,PREG_2025_0232,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0233,PREG_2025_0233,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0234,PREG_2025_0234,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0235,PREG_2025_0235,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0236,PREG_2025_0236,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0237,PREG_2025_0237,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0238,PREG_2025_0238,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0239,PREG_2025_0239,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0240,PREG_2025_0240,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0241,PREG_2025_0241,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0242,PREG_2025_0242,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0243,PREG_2025_0243,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0244,PREG_2025_0244,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0245,PREG_2025_0245,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0246,PREG_2025_0246,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0247,PREG_2025_0247,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0248,PREG_2025_0248,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0249,PREG_2025_0249,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0250,PREG_2025_0250,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0251,PREG_2025_0251,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0252,PREG_2025_0252,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0253,PREG_2025_0253,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0254,PREG_2025_0254,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0255,PREG_2025_0255,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0256,PREG_2025_0256,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0257,PREG_2025_0257,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0258,PREG_2025_0258,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0259,PREG_2025_0259,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0260,PREG_2025_0260,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0261,PREG_2025_0261,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0262,PREG_2025_0262,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0263,PREG_2025_0263,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0264,PREG_2025_0264,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0265,PREG_2025_0265,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0266,PREG_2025_0266,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0267,PREG_2025_0267,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0268,PREG_2025_0268,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0269,PREG_2025_0269,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0270,PREG_2025_0270,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0271,PREG_2025_0271,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0272,PREG_2025_0272,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0273,PREG_2025_0273,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0274,PREG_2025_0274,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0275,PREG_2025_0275,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0276,PREG_2025_0276,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0277,PREG_2025_0277,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0278,PREG_2025_0278,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0279,PREG_2025_0279,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0280,PREG_2025_0280,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0281,PREG_2025_0281,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0282,PREG_2025_0282,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0283,PREG_2025_0283,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0284,PREG_2025_0284,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0285,PREG_2025_0285,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0286,PREG_2025_0286,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0287,PREG_2025_0287,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0288,PREG_2025_0288,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0289,PREG_2025_0289,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0290,PREG_2025_0290,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0291,PREG_2025_0291,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0292,PREG_2025_0292,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0293,PREG_2025_0293,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0294,PREG_2025_0294,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0295,PREG_2025_0295,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0296,PREG_2025_0296,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0297,PREG_2025_0297,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0298,PREG_2025_0298,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0299,PREG_2025_0299,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0300,PREG_2025_0300,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0301,PREG_2025_0301,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0302,PREG_2025_0302,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0303,PREG_2025_0303,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0304,PREG_2025_0304,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0305,PREG_2025_0305,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0306,PREG_2025_0306,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0307,PREG_2025_0307,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0308,PREG_2025_0308,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0309,PREG_2025_0309,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0310,PREG_2025_0310,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0311,PREG_2025_0311,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0312,PREG_2025_0312,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0313,PREG_2025_0313,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0314,PREG_2025_0314,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0315,PREG_2025_0315,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0316,PREG_2025_0316,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0317,PREG_2025_0317,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0318,PREG_2025_0318,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0319,PREG_2025_0319,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0320,PREG_2025_0320,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0321,PREG_2025_0321,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0322,PREG_2025_0322,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0323,PREG_2025_0323,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0324,PREG_2025_0324,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0325,PREG_2025_0325,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0326,PREG_2025_0326,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0327,PREG_2025_0327,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0328,PREG_2025_0328,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0329,PREG_2025_0329,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0330,PREG_2025_0330,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0331,PREG_2025_0331,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0332,PREG_2025_0332,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0333,PREG_2025_0333,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0334,PREG_2025_0334,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0335,PREG_2025_0335,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0336,PREG_2025_0336,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0337,PREG_2025_0337,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0338,PREG_2025_0338,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0339,PREG_2025_0339,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0340,PREG_2025_0340,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0341,PREG_2025_0341,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0342,PREG_2025_0342,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0343,PREG_2025_0343,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0344,PREG_2025_0344,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0345,PREG_2025_0345,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0346,PREG_2025_0346,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0347,PREG_2025_0347,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0348,PREG_2025_0348,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0349,PREG_2025_0349,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0350,PREG_2025_0350,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0351,PREG_2025_0351,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0352,PREG_2025_0352,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0353,PREG_2025_0353,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0354,PREG_2025_0354,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0355,PREG_2025_0355,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0356,PREG_2025_0356,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0357,PREG_2025_0357,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0358,PREG_2025_0358,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0359,PREG_2025_0359,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0360,PREG_2025_0360,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0361,PREG_2025_0361,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0362,PREG_2025_0362,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0363,PREG_2025_0363,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0364,PREG_2025_0364,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0365,PREG_2025_0365,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0366,PREG_2025_0366,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0367,PREG_2025_0367,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0368,PREG_2025_0368,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0369,PREG_2025_0369,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0370,PREG_2025_0370,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0371,PREG_2025_0371,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0372,PREG_2025_0372,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0373,PREG_2025_0373,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0374,PREG_2025_0374,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0375,PREG_2025_0375,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0376,PREG_2025_0376,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0377,PREG_2025_0377,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0378,PREG_2025_0378,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0379,PREG_2025_0379,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0380,PREG_2025_0380,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0381,PREG_2025_0381,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0382,PREG_2025_0382,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0383,PREG_2025_0383,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0384,PREG_2025_0384,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0385,PREG_2025_0385,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0386,PREG_2025_0386,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0387,PREG_2025_0387,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0388,PREG_2025_0388,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0389,PREG_2025_0389,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0390,PREG_2025_0390,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0391,PREG_2025_0391,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0392,PREG_2025_0392,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0393,PREG_2025_0393,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0394,PREG_2025_0394,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0395,PREG_2025_0395,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0396,PREG_2025_0396,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0397,PREG_2025_0397,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0398,PREG_2025_0398,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0399,PREG_2025_0399,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0400,PREG_2025_0400,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0401,PREG_2025_0401,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0402,PREG_2025_0402,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0403,PREG_2025_0403,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0404,PREG_2025_0404,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0405,PREG_2025_0405,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0406,PREG_2025_0406,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0407,PREG_2025_0407,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0408,PREG_2025_0408,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0409,PREG_2025_0409,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0410,PREG_2025_0410,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0411,PREG_2025_0411,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0412,PREG_2025_0412,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0413,PREG_2025_0413,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0414,PREG_2025_0414,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0415,PREG_2025_0415,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0416,PREG_2025_0416,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0417,PREG_2025_0417,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0418,PREG_2025_0418,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0419,PREG_2025_0419,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0420,PREG_2025_0420,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0421,PREG_2025_0421,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0422,PREG_2025_0422,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0423,PREG_2025_0423,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0424,PREG_2025_0424,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0425,PREG_2025_0425,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0426,PREG_2025_0426,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0427,PREG_2025_0427,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0428,PREG_2025_0428,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0429,PREG_2025_0429,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0430,PREG_2025_0430,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0431,PREG_2025_0431,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0432,PREG_2025_0432,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0433,PREG_2025_0433,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0434,PREG_2025_0434,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0435,PREG_2025_0435,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0436,PREG_2025_0436,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0437,PREG_2025_0437,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0438,PREG_2025_0438,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0439,PREG_2025_0439,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0440,PREG_2025_0440,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0441,PREG_2025_0441,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0442,PREG_2025_0442,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0443,PREG_2025_0443,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0444,PREG_2025_0444,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0445,PREG_2025_0445,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0446,PREG_2025_0446,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0447,PREG_2025_0447,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0448,PREG_2025_0448,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0449,PREG_2025_0449,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0450,PREG_2025_0450,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0451,PREG_2025_0451,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0452,PREG_2025_0452,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0453,PREG_2025_0453,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0454,PREG_2025_0454,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0455,PREG_2025_0455,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0456,PREG_2025_0456,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0457,PREG_2025_0457,FINAL DIAGNOSIS: Severe acute chorioamnionitis and necrotizing funisitis.
+PATH_0458,PREG_2025_0458,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0459,PREG_2025_0459,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0460,PREG_2025_0460,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0461,PREG_2025_0461,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0462,PREG_2025_0462,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0463,PREG_2025_0463,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0464,PREG_2025_0464,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0465,PREG_2025_0465,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0466,PREG_2025_0466,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0467,PREG_2025_0467,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0468,PREG_2025_0468,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0469,PREG_2025_0469,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0470,PREG_2025_0470,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0471,PREG_2025_0471,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0472,PREG_2025_0472,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0473,PREG_2025_0473,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0474,PREG_2025_0474,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0475,PREG_2025_0475,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0476,PREG_2025_0476,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0477,PREG_2025_0477,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0478,PREG_2025_0478,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0479,PREG_2025_0479,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0480,PREG_2025_0480,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0481,PREG_2025_0481,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0482,PREG_2025_0482,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0483,PREG_2025_0483,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0484,PREG_2025_0484,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0485,PREG_2025_0485,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0486,PREG_2025_0486,"FINAL DIAGNOSIS: Acute histologic chorioamnionitis, maternal stage 2. Fetal membranes with neutrophilic infiltrate."
+PATH_0487,PREG_2025_0487,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0488,PREG_2025_0488,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0489,PREG_2025_0489,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0490,PREG_2025_0490,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0491,PREG_2025_0491,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0492,PREG_2025_0492,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0493,PREG_2025_0493,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0494,PREG_2025_0494,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0495,PREG_2025_0495,FINAL DIAGNOSIS: Ruled out acute chorioamnionitis. Normal trivascular umbilical cord.
+PATH_0496,PREG_2025_0496,FINAL DIAGNOSIS: Placental parenchyma with mild villous edema. Negative for chorioamnionitis.
+PATH_0497,PREG_2025_0497,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.
+PATH_0498,PREG_2025_0498,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0499,PREG_2025_0499,FINAL DIAGNOSIS: Unremarkable term placenta.
+PATH_0500,PREG_2025_0500,CLINICAL HISTORY: Rule out chorioamnionitis. FINAL DIAGNOSIS: Mature third-trimester placenta. No evidence of chorioamnionitis or funisitis.

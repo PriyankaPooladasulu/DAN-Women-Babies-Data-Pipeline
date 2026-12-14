@@ -1,0 +1,14 @@
+{
+  "raw_obstetrics_rows": 500,
+  "linked_cohort_rows": 500,
+  "cartesian_duplication_check": "PASS",
+  "linkage_tier_breakdown": {
+    "Tier 1: Exact MRN + OHIP": 450,
+    "Tier 2: MRN + 12hr Window Fallback": 50
+  },
+  "ga_source_conflicts_flagged": 27,
+  "ultrasound_temporal_errors_flagged": 11,
+  "chorioamnionitis_positive_cases": 67,
+  "preterm_deliveries_count": 119,
+  "missing_maternal_bmi_percent": 11.4
+}

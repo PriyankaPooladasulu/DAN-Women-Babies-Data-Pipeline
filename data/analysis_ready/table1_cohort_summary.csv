@@ -1,0 +1,3 @@
+preterm_birth,n,maternal_age_mean,maternal_age_sd,bmi_missing_pct,chorioamnionitis_pct,birth_weight_median,birth_weight_iqr,nicu_admission_pct
+0,381,32.1,4.6,11.3,6.3,3375,614,4.7
+1,119,32,4.7,11.8,36.1,2763,524,77.3
